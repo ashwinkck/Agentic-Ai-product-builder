@@ -65,7 +65,7 @@ litellm.completion = patched_completion
 def get_agents():
     #1 Creating the LLM
     llm = LLM(
-    model="groq/openai\\/gpt-oss-20b",
+    model="groq/openai\\/gpt-oss-120b",
     temperature=0.3,
     max_tokens=4000
 )
